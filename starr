@@ -1,0 +1,7 @@
+echo "# Owens-scones" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/scowens2715-cybe/Owens-scones.git
+git push -u origin main
